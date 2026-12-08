@@ -7,7 +7,6 @@ I'm a Software Engineering student passionate about technology, software develop
 ## 🎓 About Me
 
 - 🎓 Second-year Bachelor's student in Software Engineering
-- 🎯 Planning to progress to a Bachelor's top-up degree
 - 💻 Interested in software engineering and application development
 - 🌱 Currently developing my C++ programming skills
 - 🚀 Working towards a career in Software Engineering
